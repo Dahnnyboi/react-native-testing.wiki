@@ -5,8 +5,4 @@ here are the big picture need to be executed
 * Login Functionality
 * Basic CRUD Operation with token
 
-### Using this package version
-`"react": "18.2.0",`
-`"react-native": "0.73.1",`
-
 
