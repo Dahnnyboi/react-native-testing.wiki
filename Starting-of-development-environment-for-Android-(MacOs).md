@@ -41,13 +41,15 @@ After installing android studio follow this instructions
 * Check the Android 13.0 ("Tiramisu") and hit apply and click Ok, this will proceed you to install the SDK Platform
 * After installation, check the Show Package Details at right bottom of the window and check the `Intel x86 Atom_64 System Image` and hit apply, this will proceed to installation of package
 * select the "SDK Tools" tab and check the box next to "Show Package Details" here as well. Look for and expand the "Android SDK Build-Tools" entry, then make sure that 33.0.0 is selected and hit apply, this will proceed to installation
-* Add the following lines to your ~/.zprofile or ~/.zshrc (if you are using bash, then ~/.bash_profile or ~/.bashrc) config file:
+* Add the following lines to your `~/.zprofile` or `~/.zshrc` (if you are using bash, then `~/.bash_profile` or` ~/.bashrc`) config file:
 
-export ANDROID_HOME=$HOME/Library/Android/sdk
-export PATH=$PATH:$ANDROID_HOME/emulator
-export PATH=$PATH:$ANDROID_HOME/platform-tools
+`export ANDROID_HOME=$HOME/Library/Android/sdk`
 
-Run source ~/.zprofile (or source ~/.bash_profile for bash) to load the config into your current shell.
+`export PATH=$PATH:$ANDROID_HOME/emulator`
+
+`export PATH=$PATH:$ANDROID_HOME/platform-tools`
+
+Run source `~/.zprofile` (or source `~/.bash_profile` for bash) to load the config into your current shell.
 
 5. Create React Native project - using this command `npx react-native@latest init ${projectName}`
 
