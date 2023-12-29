@@ -9,13 +9,15 @@ Here are the versions mentioned above
 * Node: 18.18.2
 * Watchman: 2023.12.04.00
 * Java Development Kit: 17.0.9
-* Android Studio
-* React Native: 0.73.1
+* Android Studio (below is the version needs to be installed)
 
 1. Android SDK Platform - Android 13.0 API Level 33
 2. Android SDK Platform Tools - 34.0.5
 3. Android Emulator - 33.1.24
 4. Android Virtual Device - Pixel 7 API 33 | x86_64
+
+* React Native: 0.73.1
+
 
 # Long answer:
 
