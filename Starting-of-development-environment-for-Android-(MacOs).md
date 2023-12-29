@@ -54,7 +54,7 @@ Run source `~/.zprofile` (or source `~/.bash_profile` for bash) to load the conf
 5. Create React Native project - using this command `npx react-native@latest init ${projectName}`
 
 After creating of project please note that you should do the following before running the command `npm run start`:
-* if `adb --version` command returns no version do this command `brew install --cask android-platform-tools`
+* if `adb --version` command returns no version do this command `brew install --cask android-platform-tools`, this will install Android Debug Bridge or short for adb
 * go to your project and go to android folder and create a local.properties file and paste this sdk.dir = `/Users/${username}/Library/Android/sdk` this will look for SDK directory
 
 then you can go ahead start the project using `npm run start` and `npm run android`
